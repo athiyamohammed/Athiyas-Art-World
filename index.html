@@ -405,7 +405,7 @@
             color: #FFF;
         }
 
-        /* Magazine Carousel Styling (Dedicated Section View) */
+        /* Carousel Styling (Reusable for Magazines & Quiz Certificates) */
         .carousel-outer-container {
             max-width: 650px;
             margin: 0 auto;
@@ -468,6 +468,7 @@
         .carousel-dots {
             display: flex;
             justify-content: center;
+            flex-wrap: wrap;
             gap: 0.5rem;
             margin-top: 1.2rem;
         }
@@ -577,8 +578,8 @@
             <li><a href="#artworks">Artworks</a></li>
             <li><a href="#exhibitions">Exhibitions</a></li>
             <li><a href="#videos">Podcasts & Media</a></li>
-            <li><a href="#certificates">Education & Awards</a></li>
             <li><a href="#magazines">Magazine Features</a></li>
+            <li><a href="#certificates">Education & Awards</a></li>
             <li><a href="#forever">Forever Business</a></li>
         </ul>
     </nav>
@@ -860,6 +861,16 @@
                             <p>Featured showcase of traditional acrylic colors artwork.</p>
                         </div>
                     </div>
+
+                    <div class="carousel-slide">
+                        <img src="mag-5.png" alt="Chithrakala e-Monthly Magazine Feature December 2026">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Featured Artist</span>
+                            <h4>Chithrakala e-Monthly Magazine (Dec 2026)</h4>
+                            <p><strong>Section:</strong> "Mana Chithrakarulu" (Our Artists) - Page 5</p>
+                            <p>Featured showcase of devotional acrylic colors artwork of Lord Shiva.</p>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Navigation Controls -->
@@ -873,6 +884,7 @@
                 <span class="dot" data-index="1"></span>
                 <span class="dot" data-index="2"></span>
                 <span class="dot" data-index="3"></span>
+                <span class="dot" data-index="4"></span>
             </div>
         </div>
     </section>
@@ -977,7 +989,6 @@
                 </div>
             </div>
         </div>
-        </div>
 
         <!-- Subsection 2: Fine Art Training Certifications -->
         <h3 class="subsection-title"><i class="fa-solid fa-newspaper"></i> Fine Art Training Certifications</h3>
@@ -993,57 +1004,173 @@
             </div>
         </div>
 
-        <!-- Subsection 3: National Government Quiz Certifications -->
+        <!-- Subsection 3: National Government Quiz Certifications (Slider) -->
         <h3 class="subsection-title"><i class="fa-solid fa-certificate"></i> National & Civic Quiz Certifications</h3>
-        <div class="card-grid">
-            <div class="img-card">
-                <img src="cert-10.jpeg" alt="Our Census Our Pride Quiz Certificate">
-                <div class="img-card-body">
-                    <span class="badge-tag">Government of India</span>
-                    <h4>Our Census, Our Pride – Quiz Episode 1</h4>
-                    <p><strong>Authority:</strong> Office of the Registrar General & Census Commissioner, India & MyGov</p>
-                    <p>Awarded under the national CENSUS campaign.</p>
+        <div class="carousel-outer-container">
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <div class="carousel-slide">
+                        <img src="cert-10.jpeg" alt="Our Census Our Pride Quiz Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Government of India</span>
+                            <h4>Our Census, Our Pride – Quiz Episode 1</h4>
+                            <p><strong>Authority:</strong> Office of the Registrar General & Census Commissioner, India & MyGov</p>
+                            <p>Awarded under the national CENSUS campaign.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-11.jpeg" alt="Anti-Drug Abuse Awareness Quiz Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Ministry of Education</span>
+                            <h4>Anti-Drug Abuse Awareness Quiz</h4>
+                            <p><strong>Authority:</strong> Ministry of Education (NCERT) & MyGov</p>
+                            <p>Recognized on International Day Against Drug Abuse & Illicit Trafficking.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-12.jpeg" alt="Kushal Bharat Viksit Bharat Quiz Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Skill Development</span>
+                            <h4>Kushal Bharat Viksit Bharat Quiz</h4>
+                            <p><strong>Authority:</strong> Ministry of Skill Development and Entrepreneurship & MyGov</p>
+                            <p>National initiative participation certificate.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-13.jpeg" alt="Weather Forecasting Quiz Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Earth Sciences</span>
+                            <h4>Weather Forecasting Quiz</h4>
+                            <p><strong>Authority:</strong> India Meteorological Department (IMD) & MyGov</p>
+                            <p>Commemorating national independence milestones.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-14.jpeg" alt="Blue Economy and Fisheries Quiz Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Fisheries Dept</span>
+                            <h4>Blue Economy and Fisheries Quiz</h4>
+                            <p><strong>Authority:</strong> Department of Fisheries (Ministry of Fisheries) & MyGov</p>
+                            <p>Civic participation in sustainable economy initiatives.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-16.jpeg" alt="Thirukkural Quiz: The Wisdom of Life Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Ministry of Education</span>
+                            <h4>Thirukkural Quiz: The Wisdom of Life</h4>
+                            <p><strong>Authority:</strong> IKS Division, Ministry of Education & MyGov</p>
+                            <p>Participation in Indian Knowledge System heritage initiative.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-17.jpeg" alt="Quiz on Agriculture and Food Processing Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Ministry of Defence</span>
+                            <h4>Quiz on Agriculture and Food Processing</h4>
+                            <p><strong>Authority:</strong> Ministry of Defence & MyGov</p>
+                            <p>National awareness participation certificate.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-18.jpeg" alt="WDRA Awareness Quiz Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Consumer Affairs</span>
+                            <h4>WDRA Awareness Quiz</h4>
+                            <p><strong>Authority:</strong> Warehousing Development and Regulatory Authority & MyGov</p>
+                            <p>Dept. of Food and Public Distribution awareness initiative.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-19.jpeg" alt="Jago Grahak Jago Quiz 2026 Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Consumer Affairs</span>
+                            <h4>Jago Grahak Jago Quiz 2026</h4>
+                            <p><strong>Authority:</strong> Department of Consumer Affairs & MyGov</p>
+                            <p>National consumer rights and awareness campaign.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-20.jpeg" alt="NUSRL-CyberPeace Cybersecurity IQ Quiz, 2026 Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Cybersecurity</span>
+                            <h4>NUSRL-CyberPeace Cybersecurity IQ Quiz, 2026</h4>
+                            <p><strong>Authority:</strong> National University of Study and Research in Law, Ranchi & MyGov</p>
+                            <p>Digital safety and cybersecurity awareness initiative.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-21.jpeg" alt="Quiz on Industrial R&D for Viksit Bharat 2047 Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Science & Technology</span>
+                            <h4>Quiz on Industrial R&amp;D for Viksit Bharat 2047</h4>
+                            <p><strong>Authority:</strong> Dept. of Scientific and Industrial Research & MyGov</p>
+                            <p>National scientific research and innovation initiative.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-22.jpeg" alt="Cyber Safety Quiz 2026 Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Ministry of Home Affairs</span>
+                            <h4>Cyber Safety Quiz 2026</h4>
+                            <p><strong>Authority:</strong> Indian Cybercrime Coordination Centre (I4C), MHA & MyGov</p>
+                            <p>Recognized as part of Cyber Awareness Month 2026.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-23.jpeg" alt="Khet Bachao Abhiyan Quiz 2026 Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Agriculture Dept</span>
+                            <h4>Khet Bachao Abhiyan Quiz 2026</h4>
+                            <p><strong>Authority:</strong> Ministry of Agriculture and Farmers Welfare & MyGov</p>
+                            <p>National agricultural awareness and farmer welfare initiative.</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="cert-24.jpeg" alt="Quiz on Thirukkural Kashi Tamil Sangamam 5.0 Certificate">
+                        <div class="img-card-body">
+                            <span class="badge-tag">Ministry of Education</span>
+                            <h4>Quiz on Thirukkural Kashi Tamil Sangamam 5.0</h4>
+                            <p><strong>Authority:</strong> Central Institute of Classical Tamil & MyGov</p>
+                            <p>Cultural heritage initiative celebrating classical Tamil literature.</p>
+                        </div>
+                    </div>
                 </div>
+
+                <!-- Navigation Controls -->
+                <button class="carousel-btn prev-btn" aria-label="Previous Slide"><i class="fa-solid fa-chevron-left"></i></button>
+                <button class="carousel-btn next-btn" aria-label="Next Slide"><i class="fa-solid fa-chevron-right"></i></button>
             </div>
 
-            <div class="img-card">
-                <img src="cert-11.jpeg" alt="Anti-Drug Abuse Awareness Quiz Certificate">
-                <div class="img-card-body">
-                    <span class="badge-tag">Ministry of Education</span>
-                    <h4>Anti-Drug Abuse Awareness Quiz</h4>
-                    <p><strong>Authority:</strong> Ministry of Education (NCERT) & MyGov</p>
-                    <p>Recognized on International Day Against Drug Abuse & Illicit Trafficking.</p>
-                </div>
-            </div>
-
-            <div class="img-card">
-                <img src="cert-12.jpeg" alt="Kushal Bharat Viksit Bharat Quiz Certificate">
-                <div class="img-card-body">
-                    <span class="badge-tag">Skill Development</span>
-                    <h4>Kushal Bharat Viksit Bharat Quiz</h4>
-                    <p><strong>Authority:</strong> Ministry of Skill Development and Entrepreneurship & MyGov</p>
-                    <p>National initiative participation certificate.</p>
-                </div>
-            </div>
-
-            <div class="img-card">
-                <img src="cert-13.jpeg" alt="Weather Forecasting Quiz Certificate">
-                <div class="img-card-body">
-                    <span class="badge-tag">Earth Sciences</span>
-                    <h4>Weather Forecasting Quiz</h4>
-                    <p><strong>Authority:</strong> India Meteorological Department (IMD) & MyGov</p>
-                    <p>Commemorating national independence milestones.</p>
-                </div>
-            </div>
-
-            <div class="img-card">
-                <img src="cert-14.jpeg" alt="Blue Economy and Fisheries Quiz Certificate">
-                <div class="img-card-body">
-                    <span class="badge-tag">Fisheries Dept</span>
-                    <h4>Blue Economy and Fisheries Quiz</h4>
-                    <p><strong>Authority:</strong> Department of Fisheries (Ministry of Fisheries) & MyGov</p>
-                    <p>Civic participation in sustainable economy initiatives.</p>
-                </div>
+            <!-- Navigation Dots -->
+            <div class="carousel-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+                <span class="dot" data-index="3"></span>
+                <span class="dot" data-index="4"></span>
+                <span class="dot" data-index="5"></span>
+                <span class="dot" data-index="6"></span>
+                <span class="dot" data-index="7"></span>
+                <span class="dot" data-index="8"></span>
+                <span class="dot" data-index="9"></span>
+                <span class="dot" data-index="10"></span>
+                <span class="dot" data-index="11"></span>
+                <span class="dot" data-index="12"></span>
+                <span class="dot" data-index="13"></span>
             </div>
         </div>
     </section>
@@ -1075,7 +1202,7 @@
         </div>
     </footer>
 
-    <!-- JavaScript for Animations and Carousel -->
+    <!-- JavaScript for Animations and Carousels -->
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const revealElements = document.querySelectorAll('.reveal');
@@ -1097,41 +1224,45 @@
         });
 
         document.addEventListener('DOMContentLoaded', () => {
-            const track = document.querySelector('.carousel-track');
-            const slides = Array.from(track.children);
-            const prevBtn = document.querySelector('.prev-btn');
-            const nextBtn = document.querySelector('.next-btn');
-            const dots = document.querySelectorAll('.dot');
-            
-            let currentIndex = 0;
+            const carousels = document.querySelectorAll('.carousel-outer-container');
 
-            const updateCarousel = (index) => {
-                track.style.transform = `translateX(-${index * 100}%)`;
-                dots.forEach((dot, i) => {
-                    dot.classList.toggle('active', i === index);
+            carousels.forEach(outer => {
+                const track = outer.querySelector('.carousel-track');
+                const slides = Array.from(track.children);
+                const prevBtn = outer.querySelector('.prev-btn');
+                const nextBtn = outer.querySelector('.next-btn');
+                const dots = outer.querySelectorAll('.dot');
+
+                let currentIndex = 0;
+
+                const updateCarousel = (index) => {
+                    track.style.transform = `translateX(-${index * 100}%)`;
+                    dots.forEach((dot, i) => {
+                        dot.classList.toggle('active', i === index);
+                    });
+                    currentIndex = index;
+                };
+
+                nextBtn.addEventListener('click', () => {
+                    const nextIndex = (currentIndex + 1) % slides.length;
+                    updateCarousel(nextIndex);
                 });
-                currentIndex = index;
-            };
 
-            nextBtn.addEventListener('click', () => {
-                const nextIndex = (currentIndex + 1) % slides.length;
-                updateCarousel(nextIndex);
+                prevBtn.addEventListener('click', () => {
+                    const prevIndex = (currentIndex - 1 + slides.length) % slides.length;
+                    updateCarousel(prevIndex);
+                });
+
+                dots.forEach((dot, index) => {
+                    dot.addEventListener('click', () => updateCarousel(index));
+                });
+
+                // Auto-play slideshow every 5 seconds
+                setInterval(() => {
+                    const nextIndex = (currentIndex + 1) % slides.length;
+                    updateCarousel(nextIndex);
+                }, 5000);
             });
-
-            prevBtn.addEventListener('click', () => {
-                const prevIndex = (currentIndex - 1 + slides.length) % slides.length;
-                updateCarousel(prevIndex);
-            });
-
-            dots.forEach((dot, index) => {
-                dot.addEventListener('click', () => updateCarousel(index));
-            });
-
-            // Auto-play slideshow every 5 seconds
-            setInterval(() => {
-                const nextIndex = (currentIndex + 1) % slides.length;
-                updateCarousel(nextIndex);
-            }, 5000);
         });
     </script>
 </body>
