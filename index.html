@@ -667,57 +667,6 @@
         .forever-text h2 { font-size: 2.3rem; color: #FFF; margin-bottom: 1rem; }
         .forever-text p { color: #C1D0C6; font-size: 1.05rem; max-width: 650px; }
 
-        /* Inquiry / Connect Box */
-        .connect-box {
-            max-width: 780px;
-            margin: 0 auto;
-            background: var(--card-bg);
-            padding: 2.8rem;
-            border-radius: 20px;
-            box-shadow: var(--shadow);
-            border: 1px solid var(--border-subtle);
-        }
-
-        .form-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 1.2rem;
-            margin-bottom: 1.2rem;
-        }
-
-        .form-control {
-            width: 100%;
-            padding: 0.85rem 1.1rem;
-            border: 1px solid rgba(59, 96, 71, 0.2);
-            border-radius: 10px;
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 0.92rem;
-            color: var(--text-dark);
-            background: #FAFDFB;
-            transition: var(--transition);
-        }
-
-        .form-control:focus {
-            outline: none;
-            border-color: var(--accent-green);
-            box-shadow: 0 0 0 3px rgba(59, 96, 71, 0.12);
-            background: #FFF;
-        }
-
-        textarea.form-control {
-            min-height: 120px;
-            resize: vertical;
-            margin-bottom: 1.4rem;
-        }
-
-        .form-status {
-            margin-top: 1rem;
-            font-size: 0.9rem;
-            color: var(--accent-green);
-            font-weight: 500;
-            display: none;
-        }
-
         /* Lightbox Modal */
         .lightbox {
             position: fixed;
@@ -907,7 +856,6 @@
             }
             .legacy-band p { margin: 0 auto; }
             .forever-banner { flex-direction: column; padding: 2.5rem; text-align: center; }
-            .form-grid { grid-template-columns: 1fr; }
             .menu-toggle { display: block; }
             .nav-links {
                 position: fixed;
@@ -944,7 +892,7 @@
             <li><a href="#videos">Podcasts & Media</a></li>
             <li><a href="#certificates">Awards & Credentials</a></li>
             <li><a href="#magazines">Magazines</a></li>
-            <li><a href="#connect">Connect</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
             <i class="fa-solid fa-bars"></i>
@@ -1545,29 +1493,7 @@
                 <h2>Wellness &amp; Business Partnership</h2>
                 <p>Independent Business Owner with Forever Living Products, combining health, wellness, and business leadership.</p>
             </div>
-            <a href="#connect" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i> Get in Touch</a>
-        </div>
-    </section>
-
-    <!-- Connect / Inquiry Section -->
-    <section id="connect" class="reveal" style="background-color: var(--accent-soft-green);">
-        <div class="section-header">
-            <span class="section-kicker">G E T &nbsp; I N &nbsp; T O U C H</span>
-            <h2>Commissions, Teaching &amp; Inquiries</h2>
-            <p>Reach out for custom artwork, art or teaching opportunities, exhibition invites, or business inquiries.</p>
-        </div>
-
-        <div class="connect-box">
-            <form id="inquiryForm">
-                <div class="form-grid">
-                    <input type="text" class="form-control" id="senderName" placeholder="Your Name" required>
-                    <input type="email" class="form-control" id="senderEmail" placeholder="Your Email" required>
-                </div>
-                <input type="text" class="form-control" id="senderSubject" placeholder="Subject (e.g., Art Commission, Teaching, Exhibition)" style="margin-bottom: 1.2rem;" required>
-                <textarea class="form-control" id="senderMessage" placeholder="Write your message..." required></textarea>
-                <button type="submit" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Send via Email</button>
-                <p class="form-status" id="formStatus">Opening your email client with your message ready to send.</p>
-            </form>
+            <a href="mailto:mohmmedathiya@gmail.com" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Email Athiya</a>
         </div>
     </section>
 
@@ -1750,22 +1676,6 @@
                 autoSlide = setInterval(() => {
                     updateCarousel((currentIndex + 1) % slides.length);
                 }, 5000);
-            });
-
-            // Mailto Form Handler
-            const inquiryForm = document.getElementById('inquiryForm');
-            const formStatus = document.getElementById('formStatus');
-
-            inquiryForm.addEventListener('submit', (e) => {
-                e.preventDefault();
-                const name = document.getElementById('senderName').value.trim();
-                const email = document.getElementById('senderEmail').value.trim();
-                const subject = encodeURIComponent(document.getElementById('senderSubject').value.trim());
-                const body = encodeURIComponent(
-                    `Name: ${name}\nEmail: ${email}\n\n${document.getElementById('senderMessage').value.trim()}`
-                );
-                window.location.href = `mailto:mohmmedathiya@gmail.com?subject=${subject}&body=${body}`;
-                formStatus.style.display = 'block';
             });
         });
     </script>
