@@ -286,7 +286,10 @@
         }
 
         /* Section Layouts */
-        section { padding: 6.5rem 8%; }
+        section {
+            padding: 6.5rem 8%;
+            scroll-margin-top: 5.5rem;
+        }
 
         .section-header {
             text-align: center;
@@ -837,6 +840,13 @@
             transform: translateY(0);
         }
 
+        /* Keep credentials immediately visible on anchor jump or filter */
+        #certificates.reveal,
+        #certificates .stagger-item {
+            opacity: 1;
+            transform: none;
+        }
+
         @media (max-width: 900px) {
             .hero { flex-direction: column; text-align: center; padding-top: 7.5rem; }
             .hero-text h1 { font-size: 2.8rem; }
@@ -875,6 +885,7 @@
             .nav-links.open { right: 0; }
             .nav-links a { font-size: 1.1rem; }
             .carousel-slide img { height: 340px; }
+            .carousel-btn { width: 40px; height: 40px; }
         }
     </style>
 </head>
@@ -911,7 +922,7 @@
             </div>
         </div>
         <div class="hero-image">
-            <img src="1.png" alt="Athiya Khatun holding artwork">
+            <img src="1.png" alt="Athiya Khatun holding artwork" decoding="async">
         </div>
     </section>
 
@@ -935,7 +946,7 @@
         <div class="card-grid">
             <div class="img-card stagger-item">
                 <div class="img-zoom-wrapper">
-                    <img src="6.png" alt="High-contrast pop art and stencil portraits">
+                    <img src="6.png" alt="High-contrast pop art and stencil portraits" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -947,7 +958,7 @@
 
             <div class="img-card stagger-item">
                 <div class="img-zoom-wrapper">
-                    <img src="2.png" alt="Detailed acrylic paintings and spiritual studies">
+                    <img src="2.png" alt="Detailed acrylic paintings and spiritual studies" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -959,7 +970,7 @@
 
             <div class="img-card stagger-item">
                 <div class="img-zoom-wrapper">
-                    <img src="4.png" alt="Colorful pattern designs and mandalas">
+                    <img src="4.png" alt="Colorful pattern designs and mandalas" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -971,7 +982,7 @@
 
             <div class="img-card stagger-item">
                 <div class="img-zoom-wrapper">
-                    <img src="5.png" alt="3D Optical Illusions and Perspective Sketches">
+                    <img src="5.png" alt="3D Optical Illusions and Perspective Sketches" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1030,7 +1041,7 @@
         <div class="video-grid">
             <div class="video-card stagger-item">
                 <div class="video-wrapper">
-                    <iframe src="https://www.youtube.com/embed/rqBhk3xbGM4" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube.com/embed/rqBhk3xbGM4" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                 </div>
                 <div class="video-card-body">
                     <div>
@@ -1038,13 +1049,13 @@
                         <h4>Amaravati Chitrakala Veedhi (Episode 5)</h4>
                         <p>Special coverage featuring Mohammed Athiya Khatun at the Amaravati Chitrakala Veedhi art exhibition in Guntur.</p>
                     </div>
-                    <a href="https://youtu.be/rqBhk3xbGM4" target="_blank" class="link-btn">Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <a href="https://youtu.be/rqBhk3xbGM4" target="_blank" rel="noopener noreferrer" class="link-btn">Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                 </div>
             </div>
 
             <div class="video-card stagger-item">
                 <div class="video-wrapper">
-                    <iframe src="https://www.youtube.com/embed/TJICqwBkTy4" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube.com/embed/TJICqwBkTy4" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                 </div>
                 <div class="video-card-body">
                     <div>
@@ -1052,13 +1063,13 @@
                         <h4>Athiya Muhammad — Bird Sanctuary Feature</h4>
                         <p>First podcast feature interview in Telugu introducing her passion for bird conservation and fine art teachings.</p>
                     </div>
-                    <a href="https://www.youtube.com/watch?v=TJICqwBkTy4" target="_blank" class="link-btn">Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <a href="https://www.youtube.com/watch?v=TJICqwBkTy4" target="_blank" rel="noopener noreferrer" class="link-btn">Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                 </div>
             </div>
 
             <div class="video-card stagger-item">
                 <div class="video-wrapper">
-                    <iframe src="https://www.youtube.com/embed/hUFBKQ9uD00" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube.com/embed/hUFBKQ9uD00" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                 </div>
                 <div class="video-card-body">
                     <div>
@@ -1066,13 +1077,13 @@
                         <h4>Athiya Muhammad — Bird Poetry &amp; Art Showcase</h4>
                         <p>Second episode feature highlighting her original poetry, mandala artwork, and bird care initiatives.</p>
                     </div>
-                    <a href="https://www.youtube.com/watch?v=hUFBKQ9uD00" target="_blank" class="link-btn">Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <a href="https://www.youtube.com/watch?v=hUFBKQ9uD00" target="_blank" rel="noopener noreferrer" class="link-btn">Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                 </div>
             </div>
 
             <div class="video-card stagger-item">
                 <div class="video-wrapper">
-                    <iframe src="https://www.youtube.com/embed/J8DbHPKzpBw" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube.com/embed/J8DbHPKzpBw" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                 </div>
                 <div class="video-card-body">
                     <div>
@@ -1080,7 +1091,7 @@
                         <h4>Amaravathi Chitrakala Veedhi — Art Feature</h4>
                         <p>News media coverage highlighting artwork presented at the Amaravathi Chitrakala Veedhi national art exhibition in Guntur.</p>
                     </div>
-                    <a href="https://www.youtube.com/watch?v=J8DbHPKzpBw" target="_blank" class="link-btn">Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <a href="https://www.youtube.com/watch?v=J8DbHPKzpBw" target="_blank" rel="noopener noreferrer" class="link-btn">Watch on YouTube <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                 </div>
             </div>
         </div>
@@ -1089,7 +1100,7 @@
         <div class="video-grid">
             <div class="video-card stagger-item">
                 <div class="video-wrapper shorts-wrapper">
-                    <iframe src="https://www.youtube.com/embed/2yQGANyQNrg" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube.com/embed/2yQGANyQNrg" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                 </div>
                 <div class="video-card-body">
                     <div>
@@ -1097,13 +1108,13 @@
                         <h4>National &amp; International Medals Reveal</h4>
                         <p>Receiving and showcasing official medals and awards from national and international art competitions.</p>
                     </div>
-                    <a href="https://youtube.com/shorts/2yQGANyQNrg" target="_blank" class="link-btn">Watch Short <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <a href="https://youtube.com/shorts/2yQGANyQNrg" target="_blank" rel="noopener noreferrer" class="link-btn">Watch Short <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                 </div>
             </div>
 
             <div class="video-card stagger-item">
                 <div class="video-wrapper shorts-wrapper">
-                    <iframe src="https://www.youtube.com/embed/GeXnKc6SoaM" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <iframe src="https://www.youtube.com/embed/GeXnKc6SoaM" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                 </div>
                 <div class="video-card-body">
                     <div>
@@ -1111,7 +1122,7 @@
                         <h4>School Teaching &amp; 3D Optical Illusion Art</h4>
                         <p>Demonstrating creative perspective drawing and optical illusion techniques taught to school students.</p>
                     </div>
-                    <a href="https://youtube.com/shorts/GeXnKc6SoaM" target="_blank" class="link-btn">Watch Short <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <a href="https://youtube.com/shorts/GeXnKc6SoaM" target="_blank" rel="noopener noreferrer" class="link-btn">Watch Short <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                 </div>
             </div>
 
@@ -1129,7 +1140,7 @@
                         <h4>Featured Art Process Reel</h4>
                         <p>Behind-the-scenes look into recent art creations and showcase highlights.</p>
                     </div>
-                    <a href="https://www.instagram.com/reel/Dcnc98-Jg4C/" target="_blank" class="link-btn">View Reel on Instagram <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    <a href="https://www.instagram.com/reel/Dcnc98-Jg4C/" target="_blank" rel="noopener noreferrer" class="link-btn">View Reel on Instagram <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
                 </div>
             </div>
         </div>
@@ -1147,7 +1158,7 @@
             <div class="carousel-container">
                 <div class="carousel-track">
                     <div class="carousel-slide">
-                        <img src="mag-1.jpg" alt="Chithrakala e-Monthly Magazine Feature August 2026">
+                        <img src="mag-1.jpg" alt="Chithrakala e-Monthly Magazine Feature August 2026" loading="lazy" decoding="async">
                         <div class="img-card-body">
                             <span class="badge-tag">Featured Artist</span>
                             <h4>Chithrakala e-Monthly Magazine (Aug 2026)</h4>
@@ -1157,7 +1168,7 @@
                     </div>
 
                     <div class="carousel-slide">
-                        <img src="mag-2.jpeg" alt="Chithrakala e-Monthly Magazine Feature September 2026">
+                        <img src="mag-2.jpeg" alt="Chithrakala e-Monthly Magazine Feature September 2026" loading="lazy" decoding="async">
                         <div class="img-card-body">
                             <span class="badge-tag">Featured Artist</span>
                             <h4>Chithrakala e-Monthly Magazine (Sep 2026)</h4>
@@ -1167,7 +1178,7 @@
                     </div>
 
                     <div class="carousel-slide">
-                        <img src="mag-3.jpeg" alt="Chithrakala e-Monthly Magazine Feature October 2026">
+                        <img src="mag-3.jpeg" alt="Chithrakala e-Monthly Magazine Feature October 2026" loading="lazy" decoding="async">
                         <div class="img-card-body">
                             <span class="badge-tag">Featured Artist</span>
                             <h4>Chithrakala e-Monthly Magazine (Oct 2026)</h4>
@@ -1177,7 +1188,7 @@
                     </div>
 
                     <div class="carousel-slide">
-                        <img src="mag-4.jpeg" alt="Chithrakala e-Monthly Magazine Feature November 2026">
+                        <img src="mag-4.jpeg" alt="Chithrakala e-Monthly Magazine Feature November 2026" loading="lazy" decoding="async">
                         <div class="img-card-body">
                             <span class="badge-tag">Featured Artist</span>
                             <h4>Chithrakala e-Monthly Magazine (Nov 2026)</h4>
@@ -1201,7 +1212,7 @@
     </section>
 
     <!-- Complete Education, Awards & Certifications Section with Filter Tabs -->
-    <section id="certificates" class="reveal" style="background-color: var(--accent-soft-green);">
+    <section id="certificates" style="background-color: var(--accent-soft-green);">
         <div class="section-header">
             <span class="section-kicker">A W A R D S &nbsp; &amp; &nbsp; C E R T I F I C A T E S</span>
             <h2>Awards, Teaching &amp; Certifications</h2>
@@ -1217,9 +1228,9 @@
 
         <div class="card-grid" id="certGrid">
             <!-- Awards & Exhibitions -->
-            <div class="img-card stagger-item" data-category="awards">
+            <div class="img-card stagger-item active" data-category="awards">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-1.jpg" alt="1st Prize Certificate - Indian Art Contest">
+                    <img src="cert-1.jpg" alt="1st Prize Certificate - Indian Art Contest" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1230,9 +1241,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="awards">
+            <div class="img-card stagger-item active" data-category="awards">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-2.jpg" alt="Manikarnika Women's Kala Ratna Award 2026 Certificate">
+                    <img src="cert-2.jpg" alt="Manikarnika Women's Kala Ratna Award 2026 Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1243,9 +1254,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="awards">
+            <div class="img-card stagger-item active" data-category="awards">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-3.jpg" alt="Future Star Artist Contest Certificate">
+                    <img src="cert-3.jpg" alt="Future Star Artist Contest Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1256,9 +1267,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="awards">
+            <div class="img-card stagger-item active" data-category="awards">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-4.jpg" alt="The Indian Art Fest Excellence Award Certificate">
+                    <img src="cert-4.jpg" alt="The Indian Art Fest Excellence Award Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1269,9 +1280,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="awards">
+            <div class="img-card stagger-item active" data-category="awards">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-5.jpg" alt="The Indian Art Fest Gold Medal Certificate">
+                    <img src="cert-5.jpg" alt="The Indian Art Fest Gold Medal Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1282,9 +1293,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="awards">
+            <div class="img-card stagger-item active" data-category="awards">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-6.jpg" alt="TWAAS 4th Chithra Kala Santha Certificate">
+                    <img src="cert-6.jpg" alt="TWAAS 4th Chithra Kala Santha Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1295,9 +1306,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="awards">
+            <div class="img-card stagger-item active" data-category="awards">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-7.png" alt="Bharat Bhushan Puraskar Certificate">
+                    <img src="cert-7.png" alt="Bharat Bhushan Puraskar Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1308,9 +1319,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="awards">
+            <div class="img-card stagger-item active" data-category="awards">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-15.jpg" alt="International Icon Award 2026 - Athiya Mohammad">
+                    <img src="cert-15.jpg" alt="International Icon Award 2026 - Athiya Mohammad" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1321,9 +1332,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="awards">
+            <div class="img-card stagger-item active" data-category="awards">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-9.jpg" alt="Khula Aasmaan Art Contest Certificate">
+                    <img src="cert-9.jpg" alt="Khula Aasmaan Art Contest Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1335,9 +1346,9 @@
             </div>
 
             <!-- Art & Teaching Courses -->
-            <div class="img-card stagger-item" data-category="teaching">
+            <div class="img-card stagger-item active" data-category="teaching">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-8.jpg" alt="Portrait Sketching Certificate">
+                    <img src="cert-8.jpg" alt="Portrait Sketching Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1348,9 +1359,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="teaching">
+            <div class="img-card stagger-item active" data-category="teaching">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-16.png" alt="Introduction to Art Therapy Certificate - Alison CPD Certified">
+                    <img src="cert-16.png" alt="Introduction to Art Therapy Certificate - Alison CPD Certified" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1361,9 +1372,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="teaching">
+            <div class="img-card stagger-item active" data-category="teaching">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-17.png" alt="Diploma in Teaching Skills for Educators - Alison CPD Certified">
+                    <img src="cert-17.png" alt="Diploma in Teaching Skills for Educators - Alison CPD Certified" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1375,9 +1386,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="teaching">
+            <div class="img-card stagger-item active" data-category="teaching">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-18.png" alt="Art & Craft Teacher Skills Certificate - Beep Learning">
+                    <img src="cert-18.png" alt="Art & Craft Teacher Skills Certificate - Beep Learning" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1389,9 +1400,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="teaching">
+            <div class="img-card stagger-item active" data-category="teaching">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-19.png" alt="Pre-Primary Teacher Training Certificate - Beep Learning">
+                    <img src="cert-19.png" alt="Pre-Primary Teacher Training Certificate - Beep Learning" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1403,9 +1414,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="teaching">
+            <div class="img-card stagger-item active" data-category="teaching">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-20.png" alt="Primary Teacher Training Certificate - Beep Learning">
+                    <img src="cert-20.png" alt="Primary Teacher Training Certificate - Beep Learning" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1418,9 +1429,9 @@
             </div>
 
             <!-- Civic & National Quizzes -->
-            <div class="img-card stagger-item" data-category="civic">
+            <div class="img-card stagger-item active" data-category="civic">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-10.jpeg" alt="Our Census Our Pride Quiz Certificate">
+                    <img src="cert-10.jpeg" alt="Our Census Our Pride Quiz Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1431,9 +1442,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="civic">
+            <div class="img-card stagger-item active" data-category="civic">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-11.jpeg" alt="Anti-Drug Abuse Awareness Quiz Certificate">
+                    <img src="cert-11.jpeg" alt="Anti-Drug Abuse Awareness Quiz Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1444,9 +1455,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="civic">
+            <div class="img-card stagger-item active" data-category="civic">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-12.jpeg" alt="Kushal Bharat Viksit Bharat Quiz Certificate">
+                    <img src="cert-12.jpeg" alt="Kushal Bharat Viksit Bharat Quiz Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1457,9 +1468,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="civic">
+            <div class="img-card stagger-item active" data-category="civic">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-13.jpeg" alt="Weather Forecasting Quiz Certificate">
+                    <img src="cert-13.jpeg" alt="Weather Forecasting Quiz Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1470,9 +1481,9 @@
                 </div>
             </div>
 
-            <div class="img-card stagger-item" data-category="civic">
+            <div class="img-card stagger-item active" data-category="civic">
                 <div class="img-zoom-wrapper">
-                    <img src="cert-14.jpeg" alt="Blue Economy and Fisheries Quiz Certificate">
+                    <img src="cert-14.jpeg" alt="Blue Economy and Fisheries Quiz Certificate" loading="lazy" decoding="async">
                     <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
                 </div>
                 <div class="img-card-body">
@@ -1503,8 +1514,8 @@
         <p style="color: #A3B5AA; margin-top: 0.5rem;">Artist • Certified Art &amp; Teaching Educator • Forever Partner</p>
 
         <div class="social-links">
-            <a href="https://www.youtube.com/@athiya999/shorts" target="_blank" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
-            <a href="https://www.instagram.com/reel/Dcnc98-Jg4C/" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/@athiya999/shorts" target="_blank" rel="noopener noreferrer" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.instagram.com/reel/Dcnc98-Jg4C/" target="_blank" rel="noopener noreferrer" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
             <a href="mailto:mohmmedathiya@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
         </div>
 
@@ -1565,25 +1576,29 @@
                 });
             });
 
-            // Scroll Reveal & Stagger
-            const revealObserver = new IntersectionObserver((entries, observer) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('active');
-                        const items = entry.target.querySelectorAll('.stagger-item');
-                        items.forEach((item, index) => {
-                            setTimeout(() => {
-                                item.classList.add('active');
-                            }, (index % 6) * 85);
-                        });
-                        observer.unobserve(entry.target);
-                    }
+            // Scroll Reveal & Stagger (with fallback so no section stays stuck)
+            const revealSections = document.querySelectorAll('.reveal');
+            const revealSection = (section) => {
+                section.classList.add('active');
+                section.querySelectorAll('.stagger-item').forEach((item, index) => {
+                    setTimeout(() => item.classList.add('active'), (index % 6) * 85);
                 });
-            }, { threshold: 0.1 });
+            };
 
-            document.querySelectorAll('.reveal').forEach(section => {
-                revealObserver.observe(section);
-            });
+            if ('IntersectionObserver' in window) {
+                const revealObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            revealSection(entry.target);
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.02, rootMargin: '120px 0px' });
+
+                revealSections.forEach(section => revealObserver.observe(section));
+            } else {
+                revealSections.forEach(revealSection);
+            }
 
             // Certificate Filter Tabs
             const filterBtns = document.querySelectorAll('#certFilterTabs .filter-btn');
@@ -1599,7 +1614,7 @@
                         const category = card.getAttribute('data-category');
                         if (filter === 'all' || category === filter) {
                             card.classList.remove('hidden-item');
-                            setTimeout(() => card.classList.add('active'), 20);
+                            card.classList.add('active');
                         } else {
                             card.classList.add('hidden-item');
                         }
