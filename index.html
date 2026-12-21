@@ -109,7 +109,7 @@
 
         .nav-links {
             display: flex;
-            gap: 1.6rem;
+            gap: 1.4rem;
             list-style: none;
         }
 
@@ -117,9 +117,10 @@
             text-decoration: none;
             color: var(--text-dark);
             font-weight: 500;
-            font-size: 0.88rem;
+            font-size: 0.86rem;
             transition: var(--transition);
             position: relative;
+            white-space: nowrap;
         }
 
         .nav-links a::after {
@@ -316,6 +317,47 @@
             display: flex;
             align-items: center;
             gap: 0.6rem;
+        }
+
+        /* Qualifications Grid */
+        .edu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 1.8rem;
+            max-width: 1080px;
+            margin: 0 auto;
+        }
+
+        .edu-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            border: 1px solid var(--border-subtle);
+            border-top: 4px solid var(--accent-green);
+            transition: var(--transition);
+        }
+
+        .edu-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .edu-card h3 {
+            font-size: 1.25rem;
+            margin: 0.4rem 0 0.45rem;
+        }
+
+        .edu-meta {
+            color: var(--accent-green);
+            font-weight: 600;
+            font-size: 0.92rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .edu-card p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
         }
 
         /* Filter Tabs */
@@ -648,8 +690,8 @@
             border-radius: 10px;
         }
 
-        /* Forever Business Banner */
-        .forever-banner {
+        /* Compact Resume Banner */
+        .resume-banner {
             background: linear-gradient(135deg, #1C2B22 0%, #0F1A13 100%);
             color: #FFF;
             border-radius: 24px;
@@ -662,13 +704,28 @@
             box-shadow: 0 15px 35px rgba(15, 26, 19, 0.15);
         }
 
-        .forever-banner:hover {
+        .resume-banner:hover {
             transform: translateY(-4px);
             box-shadow: 0 24px 48px rgba(15, 26, 19, 0.25);
         }
 
-        .forever-text h2 { font-size: 2.3rem; color: #FFF; margin-bottom: 1rem; }
-        .forever-text p { color: #C1D0C6; font-size: 1.05rem; max-width: 650px; }
+        .resume-text h2 { font-size: 2.3rem; color: #FFF; margin-bottom: 1rem; }
+        .resume-text p { color: #C1D0C6; font-size: 1.05rem; max-width: 650px; }
+
+        .resume-actions {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .resume-banner .btn-secondary {
+            border-color: rgba(255, 255, 255, 0.45);
+            color: #FFF;
+        }
+
+        .resume-banner .btn-secondary:hover {
+            background-color: rgba(255, 255, 255, 0.12);
+        }
 
         /* Lightbox Modal */
         .lightbox {
@@ -865,7 +922,8 @@
                 border-bottom: 2px solid var(--accent-soft-green);
             }
             .legacy-band p { margin: 0 auto; }
-            .forever-banner { flex-direction: column; padding: 2.5rem; text-align: center; }
+            .resume-banner { flex-direction: column; padding: 2.5rem; text-align: center; }
+            .resume-actions { justify-content: center; }
             .menu-toggle { display: block; }
             .nav-links {
                 position: fixed;
@@ -899,10 +957,10 @@
         <a href="#" class="logo">Athiya Khatun</a>
         <ul class="nav-links" id="navLinks">
             <li><a href="#artworks">Artworks</a></li>
-            <li><a href="#exhibitions">Exhibitions</a></li>
-            <li><a href="#videos">Podcasts & Media</a></li>
-            <li><a href="#certificates">Awards & Credentials</a></li>
+            <li><a href="#qualifications">Qualifications</a></li>
+            <li><a href="#certificates">Credentials</a></li>
             <li><a href="#magazines">Magazines</a></li>
+            <li><a href="#resume">Resume</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
         <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
@@ -918,7 +976,7 @@
             <p>Award-winning artist, recipient of the Manikarnika Women's Kala Ratna Award 2026, certified art and teaching educator, and a contemporary fine artist.</p>
             <div class="cta-buttons">
                 <a href="#artworks" class="btn btn-primary"><i class="fa-solid fa-images"></i> View Artworks</a>
-                <a href="#certificates" class="btn btn-secondary"><i class="fa-solid fa-award"></i> View Credentials</a>
+                <a href="#resume" class="btn btn-secondary"><i class="fa-solid fa-file-lines"></i> View Resume</a>
             </div>
         </div>
         <div class="hero-image">
@@ -934,6 +992,38 @@
         </div>
         <p>From stencil portraits, acrylic canvases, and mandalas to 3D perspective illusions and art education, every piece reflects hands-on work, storytelling, and a love for teaching and creative expression.</p>
     </div>
+
+    <!-- Qualifications / Education Section -->
+    <section id="qualifications" class="reveal">
+        <div class="section-header">
+            <span class="section-kicker">E D U C A T I O N</span>
+            <h2>Academic Qualifications</h2>
+            <p>Academic coursework, commerce foundation, and ongoing business studies.</p>
+        </div>
+
+        <div class="edu-grid">
+            <div class="edu-card">
+                <span class="badge-tag">Pursuing</span>
+                <h3>Bachelor of Business Administration (BBA)</h3>
+                <div class="edu-meta">2nd Year • 1st Year: 85%</div>
+                <p>Continuing undergraduate studies in business administration alongside fine art and teaching credentials.</p>
+            </div>
+
+            <div class="edu-card">
+                <span class="badge-tag">Coursework</span>
+                <h3>B.Com (Coursework)</h3>
+                <div class="edu-meta">Krishi Degree College, Nandigama</div>
+                <p>Completed commerce coursework building foundational accounting and business literacy.</p>
+            </div>
+
+            <div class="edu-card">
+                <span class="badge-tag">2004–2006</span>
+                <h3>Intermediate (CEC)</h3>
+                <div class="edu-meta">Board of Intermediate Education, AP</div>
+                <p>Higher secondary specialization in Civics, Economics, and Commerce.</p>
+            </div>
+        </div>
+    </section>
 
     <!-- Featured Artworks Gallery Section -->
     <section id="artworks" class="reveal" style="background-color: var(--accent-soft-green);">
@@ -1496,22 +1586,25 @@
         </div>
     </section>
 
-    <!-- Forever Business Section -->
-    <section id="forever" class="reveal">
-        <div class="forever-banner">
-            <div class="forever-text">
-                <span class="badge-tag" style="background: rgba(116, 156, 123, 0.25); color: #749C7B;">Entrepreneurship</span>
-                <h2>Wellness &amp; Business Partnership</h2>
-                <p>Independent Business Owner with Forever Living Products, combining health, wellness, and business leadership.</p>
+    <!-- Compact Resume Banner (replaces Forever Living section) -->
+    <section id="resume" class="reveal">
+        <div class="resume-banner">
+            <div class="resume-text">
+                <span class="badge-tag" style="background: rgba(116, 156, 123, 0.25); color: #749C7B;">Curriculum Vitae</span>
+                <h2>Resume</h2>
+                <p>Download Athiya Khatun’s resume or print a copy directly from your browser.</p>
             </div>
-            <a href="mailto:mohmmedathiya@gmail.com" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Email Athiya</a>
+            <div class="resume-actions">
+                <a href="Athiya Khatun - Resume.pdf" download class="btn btn-primary"><i class="fa-solid fa-download"></i> Download PDF</a>
+                <button type="button" class="btn btn-secondary" onclick="window.print()"><i class="fa-solid fa-print"></i> Print</button>
+            </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer id="contact">
         <div class="logo" style="color: #FFF;">Athiya Khatun</div>
-        <p style="color: #A3B5AA; margin-top: 0.5rem;">Artist • Certified Art &amp; Teaching Educator • Forever Partner</p>
+        <p style="color: #A3B5AA; margin-top: 0.5rem;">Artist • Certified Art &amp; Teaching Educator</p>
 
         <div class="social-links">
             <a href="https://www.youtube.com/@athiya999/shorts" target="_blank" rel="noopener noreferrer" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
